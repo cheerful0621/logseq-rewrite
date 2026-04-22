@@ -1,0 +1,7 @@
+[target.x86_64-pc-windows-gnu]
+ar = "C:\\msys64\\mingw64\\bin\\ar.exe"
+linker = "C:\\msys64\\mingw64\\bin\\gcc.exe"
+
+[env]
+CARGO_TARGET_X86_64_PC_WINDOWS_GNU_LINKER = "C:\\msys64\\mingw64\\bin\\gcc.exe"
+PATH = { value = "C:\\msys64\\mingw64\\bin;C:\\msys64\\usr\\bin;${PATH}", force = true }

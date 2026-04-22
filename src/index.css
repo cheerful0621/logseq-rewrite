@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, Avenir, Helvetica, Arial, sans-serif;
+  --color-bg: #f6f6f6;
+  --color-bg-dark: #1a1a2e;
+  --color-surface: #ffffff;
+  --color-surface-dark: #16213e;
+  --color-border: #e0e0e0;
+  --color-border-dark: #2a2a4a;
+  --color-text: #0f0f0f;
+  --color-text-dark: #e0e0e0;
+  --color-text-muted: #6b7280;
+  --color-accent: #646cff;
+  --color-accent-hover: #535bf2;
+  --color-accent-dark: #24c8db;
+  --color-page-ref: #5b8def;
+  --color-block-ref: #a78bfa;
+  --color-tag: #34d399;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-dark);
+  }
+  .block-editor {
+    background-color: var(--color-bg-dark);
+  }
+  .block-content {
+    color: var(--color-text-dark);
+  }
+  .page-title {
+    color: var(--color-text-dark);
+  }
+  input, textarea {
+    color: var(--color-text-dark);
+    background-color: var(--color-surface-dark);
+    border-color: var(--color-border-dark);
+  }
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

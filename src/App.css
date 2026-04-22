@@ -1,0 +1,67 @@
+.block-editor {
+  min-height: 200px;
+}
+
+.block-node-wrapper {
+  position: relative;
+}
+
+.block-content {
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.block-content:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+:global(.dark) .block-content:hover {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.block-text {
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.block-ref,
+:global(.page-ref),
+:global(.tag) {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0 4px;
+  margin: 0 2px;
+  transition: all 0.15s ease;
+  text-decoration: none;
+  display: inline;
+}
+
+:global(.page-ref) {
+  color: #5b8def;
+  background-color: rgba(91, 141, 239, 0.1);
+}
+
+:global(.page-ref):hover {
+  background-color: rgba(91, 141, 239, 0.2);
+  text-decoration: underline;
+}
+
+:global(.block-ref) {
+  color: #a78bfa;
+  background-color: rgba(167, 139, 250, 0.1);
+}
+
+:global(.block-ref):hover {
+  background-color: rgba(167, 139, 250, 0.2);
+  text-decoration: underline;
+}
+
+:global(.tag) {
+  color: #34d399;
+  background-color: rgba(52, 211, 153, 0.1);
+}
+
+:global(.tag):hover {
+  background-color: rgba(52, 211, 153, 0.2);
+  text-decoration: underline;
+}
